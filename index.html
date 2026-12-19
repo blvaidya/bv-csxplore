@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balchandra Vaidya · CSXplore Solutions | Engineering Leader, Java &amp; AI</title>
+    <meta name="description" content="Balchandra Vaidya: 25+ years at Sun Microsystems and Oracle. Engineering leadership, contract work, architecture reviews, and career mentoring. Java, cloud, and applied AI.">
+
+    <!-- Favicon tags (located in assets/) -->
+    <link rel="icon" href="assets/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+    <style>
+        body {
+            margin: 0;
+            background: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+<style>
+.csx-page {
+    --csx-blue: #2563eb;
+    --csx-blue-dark: #1d4ed8;
+    --csx-blue-light: #eff6ff;
+    --csx-green: #15803d;
+    --csx-green-dark: #166534;
+    --csx-green-light: #f0fdf4;
+    --csx-dark: #0f172a;
+    --csx-slate: #1e293b;
+    --csx-text: #334155;
+    --csx-muted: #64748b;
+    --csx-border: #e2e8f0;
+    --csx-surface: #f8fafc;
+    --csx-white: #ffffff;
+
+    width: 100%;
+    color: var(--csx-text);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+}
+
+.csx-page *,
+.csx-page *::before,
+.csx-page *::after {
+    box-sizing: border-box;
+}
+
+.csx-container {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 24px 20px;
+}
+
+.csx-page a {
+    text-decoration: none;
+}
+
+/* Banner */
+.csx-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--csx-border);
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* Top Brand Bar */
+.csx-topbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--csx-border);
+}
+
+.csx-brand {
+    color: var(--csx-dark);
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+}
+
+.csx-brand-xplore {
+    background: linear-gradient(135deg, #60a5fa, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.csx-brand-sub {
+    color: var(--csx-muted);
+    font-weight: 500;
+    font-size: 0.92rem;
+    margin-left: 8px;
+}
+
+.csx-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--csx-green-light);
+    border: 1px solid #bbf7d0;
+    color: var(--csx-green-dark);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 999px;
+}
+
+.csx-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #16a34a;
+}
+
+/* Hero Section */
+.csx-hero-card {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border: 1px solid var(--csx-border);
+    border-radius: 16px;
+    padding: 38px 34px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+}
+
+.csx-eyebrow {
+    display: inline-block;
+    color: var(--csx-blue);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.csx-hero-card h1 {
+    color: var(--csx-dark);
+    font-size: 2.15rem;
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+    margin: 0 0 16px;
+}
+
+.csx-hero-description {
+    font-size: 1.07rem;
+    color: #475569;
+    margin: 0 0 24px;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+}
+
+.csx-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 26px;
+    justify-content: center;
+}
+
+.csx-tag {
+    background: var(--csx-blue-light);
+    border: 1px solid #dbeafe;
+    color: var(--csx-blue-dark);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.csx-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.csx-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 0.94rem;
+    font-weight: 600;
+    transition: background 0.2s, border-color 0.2s, transform 0.15s;
+}
+
+.csx-btn:hover {
+    transform: translateY(-1px);
+}
+
+.csx-btn-primary {
+    background: var(--csx-blue);
+    border: 1px solid var(--csx-blue);
+    color: #ffffff !important;
+}
+
+.csx-btn-primary:hover {
+    background: var(--csx-blue-dark);
+    border-color: var(--csx-blue-dark);
+}
+
+.csx-btn-dark {
+    background: var(--csx-dark);
+    border: 1px solid var(--csx-dark);
+    color: #ffffff !important;
+}
+
+.csx-btn-dark:hover {
+    background: var(--csx-slate);
+}
+
+.csx-btn-secondary {
+    background: var(--csx-white);
+    border: 1px solid var(--csx-border);
+    color: var(--csx-dark) !important;
+}
+
+.csx-btn-secondary:hover {
+    background: var(--csx-surface);
+    border-color: #cbd5e1;
+}
+
+/* Proof / Metrics Strip */
+.csx-proof-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 26px 0 48px;
+}
+
+.csx-proof-item {
+    background: var(--csx-white);
+    border: 1px solid var(--csx-border);
+    border-radius: 12px;
+    padding: 18px 20px;
+}
+
+.csx-proof-value {
+    color: var(--csx-dark);
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.csx-proof-label {
+    color: var(--csx-muted);
+    font-size: 0.86rem;
+    line-height: 1.45;
+}
+
+/* Generic Sections */
+.csx-section {
+    margin: 52px 0;
+}
+
+.csx-section-heading {
+    color: var(--csx-dark);
+    font-size: 1.7rem;
+    letter-spacing: -0.4px;
+    line-height: 1.3;
+    margin: 0 0 8px;
+}
+
+.csx-section-description {
+    color: var(--csx-muted);
+    margin: 0 0 24px;
+}
+
+/* Projects Grid (2x2 Scannable) */
+.csx-project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.csx-project-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--csx-white);
+    border: 1px solid var(--csx-border);
+    border-top: 4px solid var(--csx-blue);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.csx-project-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.csx-project-tag {
+    color: var(--csx-blue);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.csx-project-card h3 {
+    color: var(--csx-dark);
+    font-size: 1.18rem;
+    margin: 0 0 10px;
+}
+
+.csx-project-card p {
+    color: var(--csx-muted);
+    font-size: 0.94rem;
+    margin: 0 0 18px;
+}
+
+.csx-card-link {
+    display: inline-block;
+    margin-top: auto;
+    color: var(--csx-blue);
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.csx-card-link:hover {
+    text-decoration: underline;
+}
+
+/* Audience / Service Blocks */
+.csx-audience {
+    border-radius: 16px;
+    padding: 32px;
+    margin: 40px 0;
+}
+
+.csx-business {
+    background: #f8fbff;
+    border: 1px solid #dbeafe;
+    border-top: 4px solid var(--csx-blue);
+}
+
+.csx-individual {
+    background: #f7fcf8;
+    border: 1px solid #dcfce7;
+    border-top: 4px solid var(--csx-green);
+}
+
+.csx-audience-label {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.csx-business .csx-audience-label {
+    color: var(--csx-blue);
+}
+
+.csx-individual .csx-audience-label {
+    color: var(--csx-green);
+}
+
+.csx-audience-heading {
+    font-size: 1.65rem;
+    color: var(--csx-dark);
+    margin: 0 0 8px;
+    letter-spacing: -0.4px;
+}
+
+.csx-audience-description {
+    color: var(--csx-muted);
+    margin: 0 0 24px;
+}
+
+.csx-service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.csx-service-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--csx-white);
+    border: 1px solid var(--csx-border);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+}
+
+.csx-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    font-size: 1.35rem;
+    margin-bottom: 14px;
+}
+
+.csx-business .csx-card-icon {
+    background: var(--csx-blue-light);
+}
+
+.csx-individual .csx-card-icon {
+    background: var(--csx-green-light);
+}
+
+.csx-service-card h3 {
+    font-size: 1.15rem;
+    color: var(--csx-dark);
+    margin: 0 0 10px;
+}
+
+.csx-service-card p {
+    color: var(--csx-muted);
+    font-size: 0.93rem;
+    margin: 0 0 14px;
+}
+
+.csx-service-list {
+    padding-left: 18px;
+    margin: 0 0 18px;
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+.csx-service-list li {
+    margin-bottom: 6px;
+}
+
+.csx-individual .csx-card-link {
+    color: var(--csx-green);
+}
+
+/* How I Work */
+.csx-work-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.csx-work-item {
+    background: var(--csx-surface);
+    border: 1px solid var(--csx-border);
+    border-left: 3px solid var(--csx-blue);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.csx-work-item h3 {
+    color: var(--csx-dark);
+    font-size: 1.02rem;
+    margin: 0 0 8px;
+}
+
+.csx-work-item p {
+    color: var(--csx-muted);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* Writing & Tools Placeholder + Experience */
+.csx-experience {
+    background: var(--csx-surface);
+    border: 1px solid var(--csx-border);
+    border-left: 5px solid var(--csx-blue);
+    border-radius: 14px;
+    padding: 30px;
+    margin: 48px 0;
+}
+
+.csx-experience h2 {
+    color: var(--csx-dark);
+    font-size: 1.55rem;
+    margin: 0 0 14px;
+}
+
+.csx-experience p {
+    color: #475569;
+    margin: 0 0 12px;
+}
+
+.csx-experience p:last-child {
+    margin-bottom: 0;
+}
+
+.csx-writing-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: var(--csx-white);
+    border: 1px dashed #cbd5e1;
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin: 40px 0;
+}
+
+.csx-writing-box h2 {
+    color: var(--csx-dark);
+    font-size: 1.3rem;
+    margin: 0 0 6px;
+}
+
+.csx-writing-box p {
+    color: var(--csx-muted);
+    font-size: 0.94rem;
+    margin: 0;
+    max-width: 650px;
+}
+
+/* Contact CTA */
+.csx-contact {
+    text-align: center;
+    background: var(--csx-dark);
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 42px 24px;
+    margin-top: 40px;
+}
+
+.csx-contact h2 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin: 0 0 12px;
+}
+
+.csx-contact p {
+    max-width: 680px;
+    color: #cbd5e1;
+    margin: 0 auto 24px;
+}
+
+.csx-contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.csx-contact-note {
+    display: block;
+    margin-top: 16px;
+    color: #93c5fd;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+/* Footer with Academy Cross-Link */
+.csx-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    color: var(--csx-muted);
+    font-size: 0.86rem;
+    padding: 24px 4px 10px;
+    margin-top: 32px;
+    border-top: 1px solid var(--csx-border);
+}
+
+.csx-footer a {
+    color: var(--csx-blue);
+    font-weight: 600;
+}
+
+.csx-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 880px) {
+    .csx-proof-grid,
+    .csx-work-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .csx-container {
+        padding: 16px;
+    }
+
+    .csx-hero-card {
+        padding: 24px 20px;
+    }
+
+    .csx-hero-card h1 {
+        font-size: 1.65rem;
+    }
+
+    .csx-audience {
+        padding: 20px;
+    }
+
+    .csx-project-grid,
+    .csx-service-grid,
+    .csx-proof-grid,
+    .csx-work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .csx-buttons,
+    .csx-contact-links {
+        flex-direction: column;
+    }
+
+    .csx-btn {
+        width: 100%;
+    }
+
+    .csx-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .csx-page *,
+    .csx-page *::before,
+    .csx-page *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+</style>
+
+<div class="csx-page">
+<div class="csx-container">
+
+    <!-- Banner -->
+    <img class="csx-banner" src="assets/csxplore-banner.svg" width="2000" height="338" alt="CSXplore Solutions: Engineering Leadership · Java · Cloud · Applied AI">
+
+    <!-- Name & Availability Bar -->
+    <div class="csx-topbar">
+        <div class="csx-brand">
+            Balchandra Vaidya
+            <span class="csx-brand-sub">· Engineering Leader</span>
+        </div>
+
+        <div class="csx-status-pill">
+            <span class="csx-status-dot" aria-hidden="true"></span>
+            Open to leadership roles and contract work
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="csx-hero-card">
+        <div class="csx-eyebrow">
+            Engineering Leadership · Java · Cloud · Applied AI
+        </div>
+
+        <h1>
+            Engineering leader who built GCC and offshore teams that worked as one with HQ.
+        </h1>
+
+        <p class="csx-hero-description">
+            <strong>25+ years</strong> across <strong>Sun Microsystems</strong> and <strong>Oracle</strong>, including building a development and Forward Deployment team as an extension of a US headquarters. Now building through <strong>CSXplore Solutions</strong> (developer tools, AI governance prototypes and learning platforms) and open to full-time or contract leadership roles, GCC and offshore team setup, architecture reviews and 1:1 career mentoring.
+        </p>
+
+        <div class="csx-tags">
+            <span class="csx-tag">Engineering Management</span>
+            <span class="csx-tag">Java Ecosystem &amp; Platforms</span>
+            <span class="csx-tag">Generative AI &amp; GCP</span>
+            <span class="csx-tag">Career &amp; Interview Mentoring</span>
+        </div>
+
+        <div class="csx-buttons">
+            <a href="mailto:bv@csxplore.com?subject=Role%20or%20Project%20Inquiry" class="csx-btn csx-btn-primary">
+                Get in Touch →
+            </a>
+            <a href="https://www.linkedin.com/in/blvaidya" target="_blank" rel="noopener noreferrer" class="csx-btn csx-btn-secondary">
+                LinkedIn Profile
+            </a>
+            <a href="#csx-business" class="csx-btn csx-btn-secondary">
+                View Services
+            </a>
+        </div>
+    </section>
+
+    <!-- Credibility Snapshot -->
+    <div class="csx-proof-grid">
+        <div class="csx-proof-item">
+            <div class="csx-proof-value">25+ Years</div>
+            <div class="csx-proof-label">Enterprise engineering, product &amp; sustaining ops across Sun &amp; Oracle</div>
+        </div>
+        <div class="csx-proof-item">
+            <div class="csx-proof-value">Global Scale</div>
+            <div class="csx-proof-label">Building distributed teams &amp; resolving mission-critical escalations</div>
+        </div>
+        <div class="csx-proof-item">
+            <div class="csx-proof-value">Hands-On AI</div>
+            <div class="csx-proof-label">Active prototypes in LLM governance, Gemini cloud synthesis &amp; quantum</div>
+        </div>
+        <div class="csx-proof-item">
+            <div class="csx-proof-value">People-First</div>
+            <div class="csx-proof-label">Practical mentoring, mock interviews &amp; leadership development</div>
+        </div>
+    </div>
+
+    <!-- 01 / Organizations & Leadership Roles -->
+    <section class="csx-audience csx-business" id="csx-business">
+        <div class="csx-audience-label">01 / FOR ORGANIZATIONS, STARTUPS &amp; HIRING TEAMS</div>
+        <h2 class="csx-audience-heading">Leadership, Contract &amp; Review Work</h2>
+        <p class="csx-audience-description">
+            I lead engineering teams and review technical designs, either embedded in your team or as an outside pair of eyes.
+        </p>
+
+        <div class="csx-service-grid">
+            <article class="csx-service-card">
+                <div class="csx-card-icon" aria-hidden="true">👥</div>
+                <h3>Engineering &amp; Technology Leadership</h3>
+                <p>
+                    Hands-on management for teams that need an interim, contract, or full-time engineering leader.
+                </p>
+                <ul class="csx-service-list">
+                    <li>Engineering &amp; sustaining team leadership</li>
+                    <li>Distributed team building &amp; global operations</li>
+                    <li>Product development &amp; delivery execution</li>
+                    <li>Escalation management &amp; operational rigor</li>
+                </ul>
+                <a class="csx-card-link" href="mailto:bv@csxplore.com?subject=Engineering%20Leadership%20or%20Role">
+                    Discuss a Role or Engagement →
+                </a>
+            </article>
+
+            <article class="csx-service-card">
+                <div class="csx-card-icon" aria-hidden="true">🔍</div>
+                <h3>Product, Architecture &amp; Tech Reviews</h3>
+                <p>
+                    Independent reviews for founders and engineering leaders weighing a design, a platform upgrade, or an AI feature.
+                </p>
+                <ul class="csx-service-list">
+                    <li>Architecture &amp; design reviews</li>
+                    <li>Java &amp; cloud modernization assessments</li>
+                    <li>Technology and build-vs-buy choices</li>
+                    <li>Written findings with prioritized fixes</li>
+                </ul>
+                <a class="csx-card-link" href="mailto:bv@csxplore.com?subject=Architecture%20or%20Tech%20Review">
+                    Request a Technical Review →
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- 02 / Individuals -->
+    <section class="csx-audience csx-individual" id="csx-individuals">
+        <div class="csx-audience-label">02 / FOR INDIVIDUALS</div>
+        <h2 class="csx-audience-heading">Mentoring, Career Prep &amp; Personal Assessments</h2>
+        <p class="csx-audience-description">
+            Practical, structured 1:1 guidance and self-assessment resources to help engineers, managers, and professionals prepare for their next career or financial milestone.
+        </p>
+
+        <div class="csx-service-grid">
+            <article class="csx-service-card">
+                <div class="csx-card-icon" aria-hidden="true">🎓</div>
+                <h3>Coaching, Mentoring &amp; Mock Interviews</h3>
+                <p>
+                    Targeted 1:1 support combining 25+ years of hiring and engineering management experience with structured feedback.
+                </p>
+                <ul class="csx-service-list">
+                    <li>Mock interviews (technical &amp; management)</li>
+                    <li>CV and LinkedIn profile reviews</li>
+                    <li>Java ecosystem &amp; IT career guidance</li>
+                    <li>Transitioning into engineering management</li>
+                </ul>
+                <a class="csx-card-link" href="mailto:bv@csxplore.com?subject=Coaching%20and%20Mentoring%20Inquiry">
+                    Coaching &amp; Mentoring Inquiry →
+                </a>
+            </article>
+
+            <article class="csx-service-card">
+                <div class="csx-card-icon" aria-hidden="true">📊</div>
+                <h3>Financial Awareness &amp; Self-Assessment</h3>
+                <p>
+                    Practical self-assessment frameworks to help individuals evaluate financial readiness, clarify priorities, and spot planning gaps.
+                </p>
+                <ul class="csx-service-list">
+                    <li>Personal financial self-assessment</li>
+                    <li>Goal clarity &amp; preparedness checkups</li>
+                    <li>Identifying gaps &amp; improvement areas</li>
+                    <li>Educational planning resources</li>
+                </ul>
+                <a class="csx-card-link" href="./financial-planning-assessment/">
+                    Explore Financial Self-Assessment →
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section class="csx-section" id="csx-work">
+        <h2 class="csx-section-heading">Selected Engineering &amp; AI Work</h2>
+        <p class="csx-section-description">
+            Hands-on prototypes and blueprints in AI governance, cloud-native synthesis, Java platforms, and optimization.
+        </p>
+
+        <div class="csx-project-grid">
+            <article class="csx-project-card">
+                <span class="csx-project-tag">AI &amp; Governance</span>
+                <h3>Intercept &amp; Redaction Framework</h3>
+                <p>
+                    Bridging the trust gap in enterprise AI adoption. Explores secure data protection, interception, and PII redaction across LLM prompts.
+                </p>
+                <a class="csx-card-link" href="https://github.com/blvaidya/ai-governance-gateway" target="_blank" rel="noopener noreferrer">
+                    View Blueprint on GitHub →
+                </a>
+            </article>
+
+            <article class="csx-project-card">
+                <span class="csx-project-tag">Cloud Native AI · GCP</span>
+                <h3>Transcript AI: Multi-Source Synthesis</h3>
+                <p>
+                    A cloud-native synthesis engine on Google Cloud that transforms multi-format audio and text sources into structured reports using Gemini.
+                </p>
+                <a class="csx-card-link" href="https://github.com/blvaidya/gcp-transcript-engine" target="_blank" rel="noopener noreferrer">
+                    Explore Cloud Engine on GitHub →
+                </a>
+            </article>
+
+            <article class="csx-project-card">
+                <span class="csx-project-tag">Platform Engineering</span>
+                <h3>Java Platform Modernization</h3>
+                <p>
+                    Over 25 years across the Java SE ecosystem, spanning engineering management, sustaining engineering, customer support, and global operations.
+                </p>
+                <a class="csx-card-link" href="mailto:bv@csxplore.com?subject=Java%20Platform%20Modernization">
+                    Discuss Modernization →
+                </a>
+            </article>
+
+            <article class="csx-project-card">
+                <span class="csx-project-tag">Emerging Architecture</span>
+                <h3>Quantum Computing &amp; Optimization</h3>
+                <p>
+                    Applied exploration of quantum computing algorithms, routing optimization problems, and emerging architectural patterns via working prototypes.
+                </p>
+                <a class="csx-card-link" href="https://github.com/blvaidya/quantum-route-optimizer" target="_blank" rel="noopener noreferrer">
+                    View Quantum Repo on GitHub →
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="csx-contact" id="csx-contact">
+        <h2>Hiring, or need a second opinion?</h2>
+        <p>
+            Hiring for a leadership or contract role, want a technical design reviewed, or looking for 1:1 career guidance? Email me directly.
+        </p>
+
+        <div class="csx-contact-links">
+            <a href="mailto:bv@csxplore.com?subject=Discussion%20with%20CSXplore%20Solutions" class="csx-btn csx-btn-primary">
+                Email bv@csxplore.com →
+            </a>
+            <a href="https://www.linkedin.com/in/blvaidya" target="_blank" rel="noopener noreferrer" class="csx-btn csx-btn-secondary">
+                Connect on LinkedIn
+            </a>
+        </div>
+
+        <span class="csx-contact-note">
+            <a href="https://github.com/blvaidya" target="_blank" rel="noopener noreferrer" style="color:#93c5fd">github.com/blvaidya</a>
+        </span>
+    </section>
+
+    <!-- Footer linking to Main Quiz Academy -->
+    <footer class="csx-footer">
+        <div>
+            <strong>CSXplore Solutions</strong> · Balchandra Vaidya
+        </div>
+        <div>
+            Also from CSXplore: interactive quizzes &amp; learning —
+            <a href="https://csxplore.com" target="_blank" rel="noopener noreferrer">
+                CSXplore Quiz Academy →
+            </a>
+        </div>
+    </footer>
+
+</div>
+</div>
+
+</body>
+</html>
